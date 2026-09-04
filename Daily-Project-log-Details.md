@@ -3,6 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Daily Internship Log</h1>
 
 24 August 2026 | Created a GitHub account, created a public repository, and learned how to create and manage GitHub Wiki pages.
+
 25 August 2026 | Researched 10 ethical hacking certification and training providers and documented their course details, fees, and duration.
 26 August 2026 | Prepared and published my resume on the GitHub Wiki.
 27 August 2026 | Familiarized myself with React and learned its basic concepts and role in frontend development.
