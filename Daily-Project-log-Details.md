@@ -18,6 +18,8 @@
 
 4 September 2026 | Prepared a technical report on React PWA based on the concepts and information studied.
 
+5 September 2026 | Prepared a technical report on Flutter 
+
 </body></html><!--EndFragment-->
 </body>
 </html>
