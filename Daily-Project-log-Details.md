@@ -8,6 +8,7 @@
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
 
+
 | 06-SEP-2026 | 6:00 PM - 8:00 PM | Created and explored the clickable UI prototype of the Doctor–Patient Medical Consultation App using Lovable AI based on the project requirements. | [Doctor–Patient App UI](https://mock-medical-magic.lovable.app) |
 
 | 05-SEP-2026 | 10:00 AM - 2:00 PM | Prepared a technical report on Flutter | [YouTube](https://www.youtube.com/@flutterdev) ; [Wikipedia](https://en.wikipedia.org/wiki/Flutter_(software)) ; [Flutter Documentation](https://docs.flutter.dev/) |
