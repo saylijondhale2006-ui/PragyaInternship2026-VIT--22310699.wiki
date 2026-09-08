@@ -16,7 +16,9 @@
 
 | 29-AUG-2026 | 10:00 AM - 12:00 PM | Learned the basics of PostgreSQL, including relational databases, tables, keys, and data organization. | [PostgreSQL - Wikipedia](https://en.wikipedia.org/wiki/PostgreSQL) |
 
-| 28-AUG-2026 00:00 | Learned the fundamentals of Docker, including containers, images, Dockerfiles, and containerization. |
+| 28-AUG-2026 | 2:00 PM - 4:00 PM | Learned the fundamentals of Docker, including containers, images, Dockerfiles, and containerization. | [Docker - Wikipedia](https://en.wikipedia.org/wiki/Docker_(software)) |
+
+
 | 27-AUG-2026 00:00 | Familiarized myself with React and learned its basic concepts and role in frontend development. |
 | 26-AUG-2026 00:00 | Prepared and published my resume on the GitHub Wiki. |
 | 25-AUG-2026 00:00 | Researched 10 ethical hacking certification and training providers and documented their course details, fees, and duration. |
