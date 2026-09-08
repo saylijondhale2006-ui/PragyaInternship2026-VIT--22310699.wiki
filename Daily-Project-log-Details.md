@@ -8,6 +8,8 @@
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
 
+| 08-SEP-2026 | 5:00 PM - 7:30 PM | Researched and prepared a research paper on “Good Practices of Project Journaling,” covering its importance, challenges, limitations, and best practices. | [PMI - Journaling](https://www.pmi.org/learning/library/journaling-learning-improving-team-performance-2004) / [PMI - Lessons Learned](https://www.pmi.org/learning/library/lessons-learned-early-often-6746) / [GitHub Docs - Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) |
+
 | 08-SEP-2026 | 11:00 AM - 2:30 PM | Researched good practices of project journaling, including maintaining regular timestamped records, documenting activities and decisions, recording issues and lessons learned, and keeping project information organized for future reference. | [PMI - Project Diary](https://www.pmi.org/learning/library/blogs-wikis-webcasts-utilization-communication-web-8198) / [PMI - Applying Lessons Learned](https://www.pmi.org/learning/library/applying-lessons-learned-implement-project-8344) / [Wikipedia - Project Diary](https://en.wikipedia.org/wiki/Project_diary) / 
 
 | 06-SEP-2026 | 6:00 PM - 8:00 PM | Created and explored the clickable UI prototype of the Doctor–Patient Medical Consultation App using Lovable AI based on the project requirements. | [Doctor–Patient App UI](https://mock-medical-magic.lovable.app) |
