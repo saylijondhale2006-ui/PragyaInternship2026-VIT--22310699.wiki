@@ -18,8 +18,10 @@
 
 | 28-AUG-2026 | 2:00 PM - 4:00 PM | Learned the fundamentals of Docker, including containers, images, Dockerfiles, and containerization. | [Docker - Wikipedia](https://en.wikipedia.org/wiki/Docker_(software)) |
 
+| 27-AUG-2026 | 10:00 AM - 12:00 PM | Familiarized myself with React and learned its basic concepts and role in frontend development. | [React - Wikipedia](https://en.wikipedia.org/wiki/React_(software)) |
 
-| 27-AUG-2026 00:00 | Familiarized myself with React and learned its basic concepts and role in frontend development. |
 | 26-AUG-2026 00:00 | Prepared and published my resume on the GitHub Wiki. |
-| 25-AUG-2026 00:00 | Researched 10 ethical hacking certification and training providers and documented their course details, fees, and duration. |
-| 24-AUG-2026 00:00 | Created a GitHub account, created a public repository, and learned how to create and manage GitHub Wiki pages. |
+
+| 25-AUG-2026 | 3.30 PM - 6:00 PM | Researched 10 ethical hacking certification and training providers and documented their course details, fees, and duration. | [Ethical Hacking - Wikipedia](https://en.wikipedia.org/wiki/Certified_Ethical_Hacker) |
+
+| 24-AUG-2026 |4.00 PM - 5.30 PM| Created a GitHub account, created a public repository, and learned how to create and manage GitHub Wiki pages. | did it using help of chatgpt
