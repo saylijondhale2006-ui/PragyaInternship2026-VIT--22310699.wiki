@@ -1,3 +1,10 @@
+***ACTIONS FOR SAYLI FROM SHRIDHAR***
+* Start putting the timestamped notes in table
+* where you remember earlier dates, work and time stamps update 
+* put reference url / websites / youtube videos you used for learning in work done notes 
+
+
+
 | Log Date | Work done |
 | -------- | --------- |
 | 05-SEP-2026 00:00 | Prepared a technical report on Flutter |
