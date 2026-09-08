@@ -5,8 +5,9 @@
 
 
 
-| Log Date | Work done |
-| -------- | --------- |
+| Log Date | Time | Work done | References |
+| --- | --- | --- | --- |
+
 | 05-SEP-2026 00:00 | Prepared a technical report on Flutter |
 | 04-SEP-2026 00:00 | Prepared a technical report on React PWA based on the concepts and information studied. |
 | 30-AUG-2026 00:00 | Researched React PWA and Flutter to understand their concepts, features, and applications. |
