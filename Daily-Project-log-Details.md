@@ -12,9 +12,8 @@
 
 | 04-SEP-2026 | 4.30 PM - 5.30 PM | Prepared a technical report on React PWA based on the concepts and information studied. | [YouTube - React js pwa tutorial](https://youtu.be/XncngGHXAOM?si=ba7I4MplpGWstzra) ; [Wikipedia - Progressive Web App](https://en.wikipedia.org/wiki/Progressive_web_app) ; [MDN - What is a Progressive Web App](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/What_is_a_progressive_web_app) |
 
-| 05-SEP-2026 | 10:00 AM - 12:00 PM | Prepared a technical report on Flutter. | YouTube / Wikipedia / Flutter Documentation |
+| 30-AUG-2026 | 10:00 AM - 12:00 PM | Researched React PWA and Flutter to understand their concepts, features, and applications. | [React PWA - Wikipedia](https://en.wikipedia.org/wiki/Progressive_web_app) / [Flutter - Wikipedia](https://en.wikipedia.org/wiki/Flutter_(software)) |
 
-| 30-AUG-2026 00:00 | Researched React PWA and Flutter to understand their concepts, features, and applications. |
 | 29-AUG-2026 00:00 | Learned the basics of PostgreSQL, including relational databases, tables, keys, and data organization. |
 | 28-AUG-2026 00:00 | Learned the fundamentals of Docker, including containers, images, Dockerfiles, and containerization. |
 | 27-AUG-2026 00:00 | Familiarized myself with React and learned its basic concepts and role in frontend development. |
