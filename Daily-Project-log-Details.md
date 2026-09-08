@@ -5,7 +5,7 @@
 
 
 
-| Log Date | Time | Work done | References |
+| Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
 
 | 05-SEP-2026 | 10:00 AM - 12:00 PM | Prepared a technical report on Flutter | [YouTube](https://www.youtube.com/@flutterdev) ; [Wikipedia](https://en.wikipedia.org/wiki/Flutter_(software)) ; [Flutter Documentation](https://docs.flutter.dev/) |
