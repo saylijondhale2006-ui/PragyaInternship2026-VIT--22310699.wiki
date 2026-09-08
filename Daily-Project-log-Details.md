@@ -8,6 +8,7 @@
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
 
+| 08-SEP-2026 | 11:00 AM - 2:30 PM | Researched good practices of project journaling, including maintaining regular timestamped records, documenting activities and decisions, recording issues and lessons learned, and keeping project information organized for future reference. | [PMI - Project Diary](https://www.pmi.org/learning/library/blogs-wikis-webcasts-utilization-communication-web-8198) / [PMI - Applying Lessons Learned](https://www.pmi.org/learning/library/applying-lessons-learned-implement-project-8344) / [Wikipedia - Project Diary](https://en.wikipedia.org/wiki/Project_diary) / [PRINCE2 - Daily Log](https://library.bsma.edu.ge/BOOKS/Managing_Successful_Projects_with_PRINCE2_7_-watermarked.pdf) |
 
 | 06-SEP-2026 | 6:00 PM - 8:00 PM | Created and explored the clickable UI prototype of the Doctor–Patient Medical Consultation App using Lovable AI based on the project requirements. | [Doctor–Patient App UI](https://mock-medical-magic.lovable.app) |
 
