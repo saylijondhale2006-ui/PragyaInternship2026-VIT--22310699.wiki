@@ -8,6 +8,8 @@
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
 
+| 06-SEP-2026 | 6:00 PM - 8:00 PM | Created and explored the clickable UI prototype of the Doctor–Patient Medical Consultation App using Lovable AI based on the project requirements. | [Doctor–Patient App UI](https://mock-medical-magic.lovable.app) |
+
 | 05-SEP-2026 | 10:00 AM - 2:00 PM | Prepared a technical report on Flutter | [YouTube](https://www.youtube.com/@flutterdev) ; [Wikipedia](https://en.wikipedia.org/wiki/Flutter_(software)) ; [Flutter Documentation](https://docs.flutter.dev/) |
 
 | 04-SEP-2026 | 4.30 PM -8.00 PM | Prepared a technical report on React PWA based on the concepts and information studied. | [YouTube - React js pwa tutorial](https://youtu.be/XncngGHXAOM?si=ba7I4MplpGWstzra) ; [Wikipedia - Progressive Web App](https://en.wikipedia.org/wiki/Progressive_web_app) ; [MDN - What is a Progressive Web App](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/What_is_a_progressive_web_app) |
