@@ -1,7 +1,8 @@
 ***ACTIONS FOR SAYLI FROM SHRIDHAR***
 * Can you have a Google Form in Marathi ???
 * I have submitted a form with ramdasangel@gmail.com login, please ignore in your assessment
-* no update of 10-Sep-2026 ??
+* no update of 10-Sep-2026 till 15-SEP,
+* know you are not well, 
 
 
 
