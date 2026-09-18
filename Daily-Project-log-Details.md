@@ -8,6 +8,7 @@
 
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
+| 16-SEP-2026 | 6:00 PM - 7:00 PM | Created a Marathi version of the Doctor Survey by translating and adapting the 15 survey questions and their response options to make the survey accessible to Marathi-speaking doctors. | [Marathi Doctor Survey](https://docs.google.com/forms/d/e/1FAIpQLSc_r0s2l2M7y2TMhdwxcTcqUawPbVbg2UwzeldAmQ_yppqueg/viewform?usp=publish-editor) |
 | 16-SEP-2026 | 2:00 PM - 3:00 PM | Created a Marathi version of the Patient Survey by translating and adapting the 13 survey questions and their response options to make the survey accessible to Marathi-speaking patients. | [Marathi Patient Survey](https://docs.google.com/forms/d/e/1FAIpQLSf7hwZwJohHk5wSv7-WXfJZGd8sTVnxLT10qlUaZ9BNrS8KbA/viewform?usp=publish-editor) |
 | 15-SEP-2026 | 4.00 PM to 6.00 PM | Created an initial patient user persona based on a 23-year-old corporate employee to understand user goals, needs, pain points, and behaviour for the Doctor–Patient App. | [Patient User Persona](https://github.com/saylijondhale2006-ui/PragyaInternship2026-VIT--22310699/wiki/Patient-user-persona) / 
 | 15-SEP-2026 | 10.00 AM to 12.30 PM | Studied user personas and behavioural archetypes to understand user goals, behaviours, needs, and pain points for the Doctor–Patient App. | [Nielsen Norman Group - Personas vs. Archetypes](https://www.nngroup.com/articles/personas-archetypes/) |
