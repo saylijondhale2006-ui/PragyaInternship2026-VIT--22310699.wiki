@@ -8,6 +8,7 @@
 
 | Logging Date | Time | Work done | References |
 | --- | --- | --- | --- |
+| 19-SEP-2026 | 12:00 PM - 4:00 PM | Distributed the Doctor Survey and started gathering responses from medical professionals to identify practical challenges in consultations, appointment handling, patient information management, and other clinical workflows relevant to the Doctor App. | [Doctor Survey – Google Form](YOUR_DOCTOR_SURVEY_LINK) |
 | 18-SEP-2026 | 8:00 PM - 10:30 PM | Explored Obsidian and its core features such as Markdown notes, note linking, Backlinks, Tags, Search, and Graph View to understand how information can be connected and organized. | [Obsidian](https://obsidian.md/) |
 | 16-SEP-2026 | 6:00 PM - 7:00 PM | Created a Marathi version of the Doctor Survey by translating and adapting the 15 survey questions and their response options to make the survey accessible to Marathi-speaking doctors. | [Marathi Doctor Survey](https://docs.google.com/forms/d/e/1FAIpQLSc_r0s2l2M7y2TMhdwxcTcqUawPbVbg2UwzeldAmQ_yppqueg/viewform?usp=publish-editor) |
 | 16-SEP-2026 | 2:00 PM - 3:00 PM | Created a Marathi version of the Patient Survey by translating and adapting the 13 survey questions and their response options to make the survey accessible to Marathi-speaking patients. | [Marathi Patient Survey](https://docs.google.com/forms/d/e/1FAIpQLSf7hwZwJohHk5wSv7-WXfJZGd8sTVnxLT10qlUaZ9BNrS8KbA/viewform?usp=publish-editor) |
