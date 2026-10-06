@@ -1,6 +1,7 @@
 ***ACTIONS FOR SAYLI FROM SHRIDHAR***
-* Good
-* 15 scientist
+* no update in Oct, today is 06-Oct 
+* You forget to work, but not forget to update project log
+* even if you mark project log that you did not do anything it is okay, but every night you have to update
 
 
 | Logging Date | Time | Work done | References |
