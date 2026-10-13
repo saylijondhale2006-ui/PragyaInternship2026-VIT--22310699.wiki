@@ -5,6 +5,7 @@
 
 
 | Logging Date | Time | Work done | References |
+
 | --- | --- | --- | --- |
 
 | 10-OCT-2026 |8:30 AM to 12:PM | Reviewed and refined the drafted scientist profiles and comparative arguments for clarity, factual consistency, and balanced presentation. Identified areas requiring stronger evidence or clearer explanations of each scientist's impact. | [Computer History Museum](https://computerhistory.org/) / [W3C - History of the Web](https://www.w3.org/about/history/) |
