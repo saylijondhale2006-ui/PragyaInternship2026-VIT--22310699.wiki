@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 
 | 10-OCT-2026 |8:30 AM to 12:PM | Reviewed and refined the drafted scientist profiles and comparative arguments for clarity, factual consistency, and balanced presentation. Identified areas requiring stronger evidence or clearer explanations of each scientist's impact. | [Computer History Museum](https://computerhistory.org/) / [W3C - History of the Web](https://www.w3.org/about/history/) |
+
 | 09-OCT-2026 |12:00 PM - 4:00 PM| Worked on the comparative discussion section, examining how theoretical discoveries, programming languages, operating systems, and internet technologies contributed differently to modern computing. | [Stanford Computer Science](https://cs.stanford.edu/) / [Computer History Museum](https://computerhistory.org/) |
 | 08-OCT-2026 |10:00 AM - 4:00 PM| Checked biographical details, technical contributions, and historical claims against reliable reference sources. Organized website and video references to support the scientist profiles and comparative discussions. | [Computer History Museum](https://computerhistory.org/) / [Stanford Engineering](https://engineering.stanford.edu/) / [W3C](https://www.w3.org/) |
 | 07-OCT-2026 | 12:00 PM - 4:00 PM | Reviewed supporting evidence and potential counterarguments for the scientist comparisons, focusing on why contributions from different areas of computing are difficult to rank using a single measure of influence. | [Computer History Museum](https://computerhistory.org/) / [W3C - History of the Web](https://www.w3.org/about/history/) |
