@@ -1,8 +1,6 @@
 ## Actions for Sayli from Shridhar
 
-- No update in Oct, today is 06-Oct.
-- You forget to work, but not forget to update project log.
-- Even if you mark project log that you did not do anything it is okay, but every night you have to update.
+- No update from 11 Oct, 
 
 ## Project Log
 
