@@ -1,6 +1,6 @@
 ## Actions for Sayli from Shridhar
 
-- No update from 11 Oct, 
+ 
 
 ## Project Log
 
