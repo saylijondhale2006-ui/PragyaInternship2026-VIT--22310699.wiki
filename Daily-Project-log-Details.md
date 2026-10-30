@@ -6,7 +6,6 @@
 
 | Logging Date | Time | Work Done | References |
 | --- | --- | --- | --- |
-
 | 17-OCT-2026 | 12:00 PM to 5:00 PM | Reviewed the proposed Doctor App features and considered how appointment details, user information, and consultation records could be organized in the database. Explored the importance of reliable data storage, validation, and secure access for different user roles. | [Prisma Documentation](https://www.prisma.io/docs) / [PostgreSQL - Database Design](https://www.postgresql.org/docs/current/ddl.html) |
 | 16-OCT-2026 | 1:00 PM to 5:00 PM | Studied how frontend and backend components communicate in a web application. Explored API request and response flows and how patient and doctor information can be exchanged between the React interface and FastAPI backend. | [MDN - HTTP Overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview) / [FastAPI - Request Body](https://fastapi.tiangolo.com/tutorial/body/) |
 | 15-OCT-2026 | 12:00 PM to 4:00 PM | Worked on identifying the major modules of the Doctor App, such as authentication, patient profiles, doctor profiles, appointment scheduling, medical records, and teleconsultation. Organized these modules according to their purpose and interactions. | [PostgreSQL Documentation](https://www.postgresql.org/docs/) / [OWASP Application Security](https://owasp.org/www-project-application-security-verification-standard/) |
